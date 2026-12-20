@@ -1,0 +1,23 @@
+* -text
+*.md text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.cmd text eol=crlf
+*.java text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.cpp text eol=lf
+*.c text eol=lf
+*.rc text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.nsi text eol=lf
+*.png binary
+*.webp binary
+*.ico binary
+*.ttf binary
+*.zip binary
+*.whl binary
+*.gz binary
+*.xz binary
+

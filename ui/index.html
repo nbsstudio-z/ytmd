@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000"><title>YTMD</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,ICONDATA">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<filter id="crisp" color-interpolation-filters="sRGB" x="-4%" y="-30%" width="108%" height="160%">
+<feComponentTransfer><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer></filter>
+</defs></svg>
+<script type="application/json" id="documents">/*LEGAL*/</script>
+<section hidden id="legal" aria-labelledby="gateTitle">
+  <div class="spread">
+    <h2 id="gateTitle">Before you start</h2>
+    <div><button id="language">EN</button><button id="legalDone" hidden>Done</button></div>
+  </div>
+  <div id="publisher" class="tiny"></div>
+  <div id="policies" class="seg" role="group" aria-label="Documents">
+    <button id="termsTab">Terms</button><button id="privacyTab">Privacy</button><button id="licensesTab">Licenses</button>
+  </div>
+  <button id="libraryInfo">yt-dlp · Unlicense　 FFmpeg · LGPL 2.1+</button>
+  <select id="licenseName" aria-label="Select license" hidden></select>
+  <article id="readDoc" tabindex="0" aria-label="Document"></article>
+  <div id="choices">
+    <label for="agree"><input id="agree" type="checkbox" autocomplete="off"><span id="agreement"></span></label>
+    <div class="spread">
+      <button id="decline" class="secondary">Decline</button>
+      <button id="accept" class="primary" disabled>Accept</button>
+    </div>
+  </div>
+  <div id="legalError" role="alert" hidden></div>
+</section>
+<section id="locked" hidden>
+  <h2 id="lockTitle">Downloads are locked</h2>
+  <p id="lockInfo">Close this window or return to review the terms.</p>
+  <button id="review" class="secondary">Review terms</button>
+</section>
+<div class="shell" hidden>
+<header class="spread">
+ <h1><img alt="" class="dayIcon" src="data:image/png;base64,LIGHTMARK" width="48" height="48"><img class="nightIcon" alt="" src="data:image/png;base64,ICONDATA" width="48" height="48"><span class="ink">YTMD</span></h1>
+ <div class="headerButtons">
+ <button class="square" id="telegram" aria-label="Telegram" title="Telegram" aria-haspopup="dialog"><i class="sprite" data-cut="telegram"></i></button>
+ <button class="square" id="settings" aria-haspopup="dialog"><i class="sprite" data-cut="settings"></i></button>
+ </div>
+</header>
+<main>
+<section id="form">
+ <div id="fields" role="group"></div>
+ <div class="spread tiny" id="multi" hidden><span class="ink" id="count"></span><button class="ink" id="wipe"></button></div>
+ <div id="tabs" role="group" class="pair">
+ <button id="audioTab" data-cut="audio" data-on="audioOn" aria-pressed="true"><span class="label"><i class="sprite" data-cut="music"></i><span class="ink" id="audioName"></span></span></button>
+ <button id="videoTab" data-cut="film" data-on="filmOn" aria-pressed="false"><span class="label"><i class="sprite" data-cut="video"></i><span class="ink" id="videoName"></span></span></button>
+ </div>
+ <div class="options" id="formats" role="group"></div>
+ <button id="start" data-cut="download"><span class="label"><i class="sprite" data-cut="down"></i><span id="startText" class="ink"></span></span></button>
+</section>
+<section id="progress" hidden>
+ <div class="spread tiny"><span id="position" class="ink"></span><span id="mode" class="ink"></span></div>
+ <h2 class="ink" id="stage" aria-live="polite"></h2>
+ <p class="ink" id="title"></p>
+ <div id="transfer" class="meter">
+ <div id="rail" data-cut="rail" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
+ <span id="pct" class="ink"></span>
+ </div>
+ <div class="spread tiny" id="summary"><span id="stats" class="ink"></span><span class="ink" id="overall"></span></div>
+ <div id="queueRail" data-cut="rail" role="progressbar" aria-valuemin="0" hidden></div>
+ <div id="details" tabindex="0" hidden><div id="errors" class="ink"></div><p class="tiny ink" id="extra"></p></div>
+ <div id="actions">
+ <button data-cut="white" id="pauseBtn"><span class="label"><i class="sprite" data-cut="pause"></i><span class="ink" id="pauseText"></span></span></button>
+ <button data-cut="resume" id="resume"><span class="ink"></span></button>
+ <button data-cut="open" id="retry"><span class="ink"></span></button>
+ <button data-cut="open" id="open"><span class="ink"></span></button>
+ <button data-cut="new" id="again"><span class="ink"></span></button>
+ </div>
+</section>
+<button id="pick" dir="ltr"><span id="folderName" class="ink"></span><i class="sprite" data-cut="next"></i></button>
+<div class="warning" id="warning" data-cut="error" role="alert" hidden><span class="ink"></span></div>
+</main>
+</div>
+<div id="shade" hidden>
+ <section role="dialog" aria-modal="true" aria-labelledby="modalName" id="panel" data-cut="prefs">
+ <div class="spread" id="panelHead"><h2 id="modalName" class="ink"></h2><button class="square" id="close"><i class="sprite" data-cut="close"></i></button></div>
+ <div id="prefs">
+  <div class="pair" id="themes" role="group">
+   <button id="dark" data-cut="night" data-on="nightOn"><span class="label"><i class="sprite" data-cut="moon"></i><span class="ink" id="darkName"></span></span></button>
+   <button id="light" data-cut="day" data-on="dayOn"><span class="label"><i class="sprite" data-cut="sun"></i><span class="ink" id="lightName"></span></span></button>
+  </div>
+  <div class="pair" id="langs" role="group" aria-label="Language">
+   <button id="en" data-cut="night" data-on="nightOn" aria-label="English" lang="en"><span class="label"><i class="sprite" data-cut="enFlag"></i><span class="ink">En</span></span></button>
+   <button id="ru" data-cut="day" data-on="dayOn" aria-label="Русский" lang="ru"><span class="label"><i class="sprite" data-cut="ruFlag"></i><span class="ink">Ru</span></span></button>
+  </div>
+  <div class="spread" id="tools"><span id="version" class="ink">YTMD - 5.0</span><button id="legalButton" class="ink"></button><button id="test" class="ink"></button></div>
+ </div>
+ <div id="community" hidden>
+  <p id="channelCopy" class="ink"></p>
+  <button id="goChannel" data-cut="go"><span class="label"><i class="sprite" data-cut="smallPlane"></i><span class="ink" id="goText"></span></span></button>
+ </div>
+ <div id="confirm" hidden><p id="confirmText" class="ink"></p><button data-cut="discard" id="discard"><span class="ink"></span></button></div>
+ </section>
+</div>
+<script>/*SPRITES*/</script>
+<script>/*I18N*/</script>
+<script>/*JS*/</script>
+</body></html>

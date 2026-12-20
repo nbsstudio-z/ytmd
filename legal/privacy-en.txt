@@ -1,0 +1,16 @@
+How data is handled
+
+On this device
+YTMD stores preferences, the selected folder and an acceptance record with the date, revision and digest of the terms. The queue and temporary files may keep links, IDs, titles, status and error messages. Saved files may include the source URL, creator, description, tags and artwork. Track titles may appear in Android notifications. A folder provider may sync saved files to the cloud.
+
+Network
+When you start a download, your device contacts YouTube, Google and media delivery services directly. They can see your IP address, requested media IDs and connection details. Processing may take place outside Russia. YTMD does not request account login or browser cookies. It has no built-in analytics or remote server for collecting links. Windows uses a local address on this computer for its interface. Your browser and operating system have their own privacy settings.
+
+NBS on Telegram
+The paper plane opens a local dialog. Only the button marked “Перейти” opens https://t.me/nbs_st in Telegram or a browser. The external service’s privacy policy then applies. YTMD does not add user identifiers or download details to the link.
+
+Removing data
+Stop downloads and clear the queue. To remove preferences and acceptance, clear app storage on Android. On Windows, exit completely and remove %LOCALAPPDATA%\YTMD. Delete saved media and browser history separately as needed.
+
+Link distribution
+Telegram subscription checks and any download website are separate from the app. They may keep logs and use other processors. Review the operator details and privacy policy on the distribution page before providing any information. The app does not request a Telegram ID or send download history to Telegram.

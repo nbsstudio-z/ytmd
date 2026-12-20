@@ -1,0 +1,5 @@
+<resources>
+    <string name="channel_link" translatable="false">https://t.me/nbs_st</string>
+    <string name="channel_message" translatable="false">Больше об этой программе и наших разработках в telegram канале</string>
+    <string name="channel_action" translatable="false">Перейти</string>
+</resources>

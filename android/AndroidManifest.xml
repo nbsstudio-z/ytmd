@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.ytmd.ru" android:versionCode="500" android:versionName="5.0">
+ <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.WAKE_LOCK"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+ <application android:allowBackup="false" android:usesCleartextTraffic="false" android:extractNativeLibs="true" android:theme="@style/App" android:label="YTMD" android:icon="@mipmap/launcher" android:roundIcon="@mipmap/launcher" android:supportsRtl="true">
+  <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+  <activity android:screenOrientation="portrait" android:resizeableActivity="false" android:name=".MainActivity" android:exported="true" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden|uiMode">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+   <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
+  </activity>
+  <service android:name=".QueueService" android:exported="false" android:foregroundServiceType="dataSync"/>
+  <receiver android:name=".QueueService$PauseReceiver" android:exported="false"/>
+ </application>
+</manifest>
